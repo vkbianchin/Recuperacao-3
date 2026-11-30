@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>cadê o equipamento</title>
+</head>
+<body>
+
+<h1>Cadê o Equipamento?</h1>
+<div>consulta de equipamentos (versão teste)</div>
+<br>
+
+<button id="btn-carregar" type="button">carregar equipamentos</button>
+<div id="mensagem"></div>
+<br>
+
+Resposta: GET /equipamentos<br>
+<pre id="resposta-json">nenhuma requisição ainda</pre>
+
+<b>Equipamentos</b> &nbsp;
+Filtrar por status:
+<select id="filtro-status">
+<option value="todos">Todos</option>
+<option value="disponivel">Disponível</option>
+<option value="emprestado">Emprestado</option>
+<option value="manutencao">Em manutenção</option>
+</select>
+
+
+<table border="1">
+<thead>
+<tr><th>#</th><th>Nome</th><th>Tipo</th><th>Status</th></tr>
+</thead>
+<tbody id="corpo-tabela"></tbody>
+</table>
+
+<script src="app.js"></script>
+</body>
+</html>
